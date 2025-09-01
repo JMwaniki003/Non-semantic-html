@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+      <title>Non-semantic HTML Example</title>
+        <style>
+            /* tiny styling so structure is visible */
+                .header { background:#eee; padding:12px; }
+                    .nav { background:#ddd; padding:8px; margin:6px 0; }
+                        .content { padding:12px; }
+                            .sidebar { background:#f7f7f7; padding:10px; margin-top:6px; }
+                                .footer { background:#eee; padding:10px; margin-top:12px; }
+                                  </style>
+                                  </head>
+                                  <body>
+
+                                    <!-- Instead of <header> this uses a div -->
+                                      <div class="header">
+                                          <div class="logo">My Site</div>
+                                              <div class="tagline">Just a tagline</div>
+                                                </div>
+
+                                                  <!-- Instead of <nav> this uses a div -->
+                                                    <div class="nav">
+                                                        <a href="#">Home</a> |
+                                                            <a href="#">About</a> |
+                                                                <a href="#">Contact</a>
+                                                                  </div>
+
+                                                                    <!-- Instead of <main>/<article> this uses a generic content div -->
+                                                                      <div class="content">
+                                                                          <div class="post-title">Why non-semantic HTML matters</div>
+                                                                              <div class="post-body">
+                                                                                    <p>This site uses only <code>div</code> and <code>span</code> for structure rather than semantic tags.</p>
+                                                                                          <p>Search engines, screen readers, and other tools get less useful information as a result.</p>
+                                                                                              </div>
+                                                                                                </div>
+
+                                                                                                  <!-- Instead of <aside> this uses a generic sidebar div -->
+                                                                                                    <div class="sidebar">
+                                                                                                        <strong>Related</strong>
+                                                                                                            <div>- Link A</div>
+                                                                                                                <div>- Link B</div>
+                                                                                                                  </div>
+
+                                                                                                                    <!-- Instead of <footer> this uses a div -->
+                                                                                                                      <div class="footer">
+                                                                                                                          © 2025 My Site
+                                                                                                                            </div>
+
+                                                                                                                            </body>
+                                                                                                                            </html>
